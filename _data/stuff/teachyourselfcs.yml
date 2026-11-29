@@ -86,6 +86,8 @@
       text: Home website
     - link: https://csapp.cs.cmu.edu/3e/labs.html
       text: Labs
+    - link: https://github.com/aringq10/uni-hw/tree/main/onmyown/cs-app/labs
+      text: My solutions for the labs
     - link: https://github.com/yangwenbo99/csapp-global-errata
       text: Unofficial errata for the global edition of CS:APP
   progress:
@@ -112,14 +114,10 @@
             bit of gdb.
       - cols:
         - Bomb lab
-        - v: |
+        - |
             Oct 7 - Oct 9
             (7.7)
             (3/3)
-          c: |
-            Cool lab. [My solution][bomb-lab].
-
-            [bomb-lab]:https://github.com/aringq10/uni-hw/tree/main/onmyown/cs-app/labs/bomb
       - cols:
         - Ch. 4(144)
         - v: |
@@ -137,3 +135,9 @@
           Nov 10 - Nov 23
           (6.3/12.5)
           (14/14)
+      - cols:
+        - Attack lab
+        - |
+            Nov 24 - Nov 29
+            (4.5)
+            (6/6)
