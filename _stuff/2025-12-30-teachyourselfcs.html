@@ -44,7 +44,7 @@ modified_from:
                 <td>
                   {{ col.v | strip | newline_to_br | markdownify }}
                   {% if col.c %}
-                    <div class="note">{{ col.c | prepend: "\* " | markdownify }}</div>
+                    {{ col.c | prepend: "\* " | markdownify | replace: "<p>", '<p class="note">' }}
                   {% endif %}
                 </td>
               {% else %}

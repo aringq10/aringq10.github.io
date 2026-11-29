@@ -19,19 +19,10 @@
 }
 
 // An aside under a block of content — a caveat, a footnote, a "* but...".
-.note {
+p.note {
   color: var(--color-text-muted);
   font-size: $font-size-sm;
   font-style: italic;
-  margin-top: $space-sm;
-
-  p {
-    margin: 0 0 $space-sm;
-
-    &:last-child {
-      margin-bottom: 0;
-    }
-  }
 }
 
 // An unmarked list of short, secondary lines — names, tags, asides.

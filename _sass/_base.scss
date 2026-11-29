@@ -119,6 +119,10 @@ td {
   border: $border-width solid var(--color-border);
   text-align: left;
   vertical-align: top;
+
+  > :last-child {
+    margin-bottom: 0
+  }
 }
 th {
   background: var(--color-table-th-bg);
