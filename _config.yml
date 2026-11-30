@@ -17,6 +17,9 @@ themes:
 
 # `icon` names a file in _includes/icons/.
 socials:
+  - name: "track.aringas.dev"
+    icon: track
+    url: "https://track.aringas.dev"
   - name: aringq10
     icon: github
     url: "https://github.com/aringq10"
