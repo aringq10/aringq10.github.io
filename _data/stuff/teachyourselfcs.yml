@@ -62,12 +62,31 @@
         - Ch. 6(82)
         - v: |
             Jan 8 - Jan 14
-            (1.8h/6h)
+            (4.2h/6h)
             (6/7)
             (0.8 1.4 1.4 0.5 0 0.4 1.4)
           c: |
             Skipped all of the calculation problems with probability and stuff, may come back to them later, but
             didn't seem very interesting.
+      - cols:
+        -  Ch. 7(76)
+        - |
+          Jan 16 - Jan 29
+          (4.5h/6.4h)
+          (5/14)
+          (0.7 0x3 0.9 0x4 0.6 2.3 0x2 1.9)
+      - cols:
+        - Ch. 8(84)
+        - |
+          Jan 31 - Feb 4
+          (4.6h/7.5h)
+          (5/5)
+          (1.7 2.1 0.8 1.9 1)
+      - cols:
+        - TOTAL 3-8(510)
+        - |
+          (33.6h/52.9h)
+          (32/47)
 
 - title: |
     **Structure and Interpretation of Computer Programs (2e)**
@@ -97,7 +116,7 @@
       - Chapter(pages) / Lab
       - |
         Started - Finished
-        (Time-spent-excl-hw/Total-time)
+        (Hours-spent-excl-hw/Total-Hours)
         (Days-studied/Total-days)
     rows:
       - cols:
